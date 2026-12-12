@@ -44,10 +44,10 @@ function PackCard({ pack, index }: { pack: Pack; index: number }) {
           <Image
             src={pack.image}
             alt={pack.alt}
-            width={417}
-            height={208}
+            width={1200}
+            height={563}
             sizes="(min-width: 1280px) 300px, (min-width: 640px) 45vw, 92vw"
-            className="aspect-[2/1] w-full object-contain"
+            className="aspect-[1200/563] w-full object-cover"
           />
         </div>
         <div className="flex flex-1 flex-col p-5">
@@ -91,8 +91,8 @@ export function Packages() {
         <div className="max-w-2xl">
           <h2 className="text-[clamp(2.2rem,5vw,4rem)]">Elige tu transformación</h2>
           <p className="mt-4 text-[1.15rem] font-medium">
-            Cuatro combos con nivel de poder Dragon Ball para celebrar a lo grande. Precios estimados sujetos a
-            confirmación.
+            Cuatro niveles de poder, cuatro héroes del anime: Naruto, One Piece, Kimetsu no Yaiba y Dragon Ball.
+            Precios estimados sujetos a confirmación.
           </p>
         </div>
         <ul className="mt-12 grid gap-7 sm:grid-cols-2 xl:grid-cols-4">
