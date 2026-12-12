@@ -1,31 +1,59 @@
 import type { CSSProperties } from "react";
 import Image from "next/image";
 
-const ITEMS = [
+type MenuItem = {
+  title: string;
+  text: string;
+  image: string;
+  alt: string;
+  width: number;
+  height: number;
+  tilt: string;
+  /** Fotos de producto con fondo blanco: se muestran completas, sin recorte. */
+  contain?: boolean;
+};
+
+const ITEMS: MenuItem[] = [
   {
     title: "Tejuino y tuba",
     text: "El sabor tradicional de la costa, bien frío y en vaso de litro.",
     image: "/img/bebidas.jpg",
     alt: "Vaso de tejuino con limón y vaso de tuba con canela y hielo",
+    width: 768,
+    height: 494,
     tilt: "-2deg",
   },
   {
-    title: "Duritos preparados",
-    text: "Crujientes, con salsa, limón y chile. Llenos de sabor.",
-    image: "/img/duritos.jpg",
-    alt: "Vasos de duritos preparados con salsa, crema y limón",
+    title: "Chicharrón preparado",
+    text: "De cuadro, con repollo, jitomate, pepino, cebolla, crema, queso y salsa.",
+    image: "/img/chicharron.webp",
+    alt: "Chicharrón de cuadro preparado con repollo, jitomate, pepino, crema, queso y salsa",
+    width: 1000,
+    height: 563,
     tilt: "1.5deg",
   },
   {
+    title: "Tostilocos",
+    text: "La bolsa de Tostitos cargada con salsa, crema y chile.",
+    image: "/img/tostilocos.webp",
+    alt: "Bolsa de Tostitos abierta cargada con salsa, crema y chile en polvo",
+    width: 1000,
+    height: 667,
+    tilt: "-1deg",
+    contain: true,
+  },
+  {
     title: "Maruchan preparada",
-    text: "Propuesta de complemento para tu fiesta.",
+    text: "Con chile, limón y salsas. Incluida en los niveles 03 y 04.",
     image: "/img/maruchan.jpg",
     alt: "Maruchan preparada con botanas",
-    tilt: "-1deg",
+    width: 768,
+    height: 494,
+    tilt: "1deg",
   },
 ];
 
-const EXTRAS = ["Esquites", "Tostilocos", "Fruta con chamoy", "Gomitas enchiladas", "Paletas locas"];
+const EXTRAS = ["Esquites", "Fruta con chamoy", "Gomitas enchiladas", "Paletas locas"];
 
 export function MenuSection() {
   return (
@@ -49,21 +77,23 @@ export function MenuSection() {
           />
         </div>
 
-        <ul className="mt-14 grid gap-10 md:grid-cols-3 md:gap-7">
+        <ul className="mt-14 grid gap-10 sm:grid-cols-2 sm:gap-x-7 xl:grid-cols-4">
           {ITEMS.map((item, i) => (
             <li key={item.title} data-reveal style={{ "--i": i, "--r": item.tilt } as CSSProperties}>
               <figure className="group">
                 <div
-                  className="overflow-hidden rounded-[18px] border-[3px] border-ink shadow-[7px_8px_0_var(--red)]"
+                  className={`overflow-hidden rounded-[18px] border-[3px] border-ink shadow-[7px_8px_0_var(--red)] ${
+                    item.contain ? "bg-white" : ""
+                  }`}
                   style={{ rotate: item.tilt }}
                 >
                   <Image
                     src={item.image}
                     alt={item.alt}
-                    width={768}
-                    height={494}
-                    sizes="(min-width: 768px) 30vw, 92vw"
-                    className="aspect-[4/3] w-full object-cover transition-transform duration-700 ease-[var(--ease-out)] group-hover:scale-[1.06]"
+                    width={item.width}
+                    height={item.height}
+                    sizes="(min-width: 1280px) 290px, (min-width: 640px) 45vw, 92vw"
+                    className={`aspect-[4/3] w-full ${item.contain ? "object-contain p-3" : "object-cover"} transition-transform duration-700 ease-[var(--ease-out)] group-hover:scale-[1.06]`}
                   />
                 </div>
                 <figcaption className="mt-6">

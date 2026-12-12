@@ -55,7 +55,7 @@ export function Hero() {
             className="hero-rise mt-6 max-w-[34ch] text-[1.2rem] leading-relaxed text-cream/95"
             style={{ "--d": "1100ms" } as CSSProperties}
           >
-            Tejuino, tuba y duritos preparados. El sabor de Puerto Vallarta en una celebración de otro nivel.
+            Tejuino, tuba, chicharrones preparados y Tostilocos. El sabor de Puerto Vallarta en una celebración de otro nivel.
           </p>
 
           <div

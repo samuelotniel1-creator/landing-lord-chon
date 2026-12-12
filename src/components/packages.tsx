@@ -62,7 +62,7 @@ function PackCard({ pack, index }: { pack: Pack; index: number }) {
             ${pack.price}
             <span className="ml-1 font-sans text-[0.95rem] font-extrabold text-ink">MXN</span>
           </p>
-          <ul className="mt-4 mb-6 space-y-1.5">
+          <ul className="mt-4 mb-4 space-y-1.5">
             {pack.includes.map((item) => (
               <li key={item} className="flex items-start gap-2 font-semibold">
                 <Check className="mt-1 size-4 shrink-0 text-red" strokeWidth={3.5} aria-hidden="true" />
@@ -70,6 +70,9 @@ function PackCard({ pack, index }: { pack: Pack; index: number }) {
               </li>
             ))}
           </ul>
+          <p className="mb-5 border-t-2 border-dashed border-ink/30 pt-3 font-extrabold">
+            Total: <span className="tabular-nums">{pack.total}</span> productos
+          </p>
           <button
             type="button"
             className={`btn mt-auto w-full ${isSelected ? "btn-red" : ""}`}
