@@ -42,7 +42,7 @@ export const PACKS: Pack[] = [
       "10 Tostilocos",
     ],
     total: 50,
-    image: "/img/pack-onepiece.webp",
+    image: "/img/pack-onepiece-v2.webp",
     alt: "Luffy riendo junto a vasos de tejuino, paquete El Banquete del Rey Pirata",
   },
   {
