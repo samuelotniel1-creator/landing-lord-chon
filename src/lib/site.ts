@@ -24,8 +24,8 @@ export const PACKS: Pack[] = [
     anime: "Naruto",
     price: "3,500",
     includes: ["30 bebidas de 1 litro (tejuino o tuba)"],
-    image: "/img/pack-naruto.webp",
-    alt: "Naruto con el pulgar arriba junto a vasos de tejuino, paquete El Más Perrón Aquí",
+    image: "/img/pack-naruto-v2.webp",
+    alt: "Naruto lanzando un puño junto a vasos de tejuino y duritos, paquete El Más Perrón Aquí",
   },
   {
     id: "rey-pirata",
@@ -44,8 +44,8 @@ export const PACKS: Pack[] = [
     anime: "Kimetsu no Yaiba · Tanjiro",
     price: "6,500",
     includes: ["50 bebidas de 1 litro", "50 duritos", "30 Maruchan"],
-    image: "/img/pack-kimetsu.webp",
-    alt: "Tanjiro con su espada junto a vasos de tejuino, paquete Respiración del Sabor",
+    image: "/img/pack-kimetsu-v2.webp",
+    alt: "Tanjiro con su espada y respiración del agua junto a tejuino y papas preparadas, paquete Respiración del Sabor",
   },
   {
     id: "ultra-instinto",
@@ -54,8 +54,8 @@ export const PACKS: Pack[] = [
     anime: "Dragon Ball · Goku Ultra Instinto",
     price: "9,500",
     includes: ["80 bebidas de 1 litro", "80 duritos preparados", "50 Maruchan preparadas"],
-    image: "/img/pack-dragonball.webp",
-    alt: "Goku Ultra Instinto junto a bebidas, duritos y Maruchan, paquete Ultra Instinto del Sabor",
+    image: "/img/pack-dragonball-v2.webp",
+    alt: "Goku Ultra Instinto junto a bebidas, chicharrón preparado y botanas, paquete Ultra Instinto del Sabor",
   },
 ];
 
