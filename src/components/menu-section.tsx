@@ -35,12 +35,11 @@ const ITEMS: MenuItem[] = [
   {
     title: "Tostilocos",
     text: "La bolsa de Tostitos cargada con salsa, crema y chile.",
-    image: "/img/tostilocos.webp",
-    alt: "Bolsa de Tostitos abierta cargada con salsa, crema y chile en polvo",
+    image: "/img/tostilocos-v2.webp",
+    alt: "Bolsa de Tostitos abierta cargada con salsa, crema y chile en polvo, con limones sobre una mesa de madera",
     width: 1000,
-    height: 667,
+    height: 563,
     tilt: "-1deg",
-    contain: true,
   },
   {
     title: "Maruchan preparada",
